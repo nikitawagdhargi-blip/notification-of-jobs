@@ -1,0 +1,21 @@
+/* Inputs */
+.input,
+textarea,
+select {
+  font-family: var(--font-family-body);
+  font-size: var(--font-size-base);
+  padding: var(--space-2);
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  width: 100%;
+  box-sizing: border-box;
+  transition: border-color 180ms ease-in-out, box-shadow 180ms ease-in-out;
+}
+
+.input:focus,
+textarea:focus,
+select:focus {
+  border-color: var(--color-accent);
+  box-shadow: 0 0 0 2px rgba(139,0,0,0.2);
+  outline: none;
+}

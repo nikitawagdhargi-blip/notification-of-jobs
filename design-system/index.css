@@ -1,0 +1,8 @@
+/* Core design system styles */
+@import "./colors.css";
+@import "./typography.css";
+@import "./spacing.css";
+@import "./components/buttons.css";
+@import "./components/inputs.css";
+@import "./components/cards.css";
+@import "./components/layout.css";

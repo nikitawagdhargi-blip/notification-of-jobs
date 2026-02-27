@@ -1,0 +1,37 @@
+/* Typography tokens and base styles */
+:root {
+  --font-family-headings: "Merriweather", serif;
+  --font-family-body: "Helvetica Neue", Arial, sans-serif;
+
+  --font-size-base: 16px;
+  --line-height-base: 1.6;
+
+  /* Heading scale */
+  --font-size-h1: 2.5rem; /* ~40px */
+  --font-size-h2: 2rem;   /* ~32px */
+  --font-size-h3: 1.5rem; /* ~24px */
+  --font-weight-headings: 700;
+  --font-weight-body: 400;
+}
+
+body {
+  font-family: var(--font-family-body);
+  font-size: var(--font-size-base);
+  line-height: var(--line-height-base);
+  color: var(--color-text-primary);
+  background-color: var(--color-background);
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-family-headings);
+  font-weight: var(--font-weight-headings);
+  margin-top: 0;
+  margin-bottom: 24px;
+  line-height: 1.2;
+}
+
+h1 { font-size: var(--font-size-h1); }
+h2 { font-size: var(--font-size-h2); }
+h3 { font-size: var(--font-size-h3); }
